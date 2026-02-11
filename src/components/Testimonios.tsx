@@ -11,52 +11,52 @@ type Testimonio = {
 
 const testimonios: Testimonio[] = [
 	{
-		nombre: 'María S.',
-		texto: 'Después de mi cirugía de rodilla, Wanda me ayudó a recuperar completamente la movilidad. Su profesionalismo y calidez humana son excepcionales.',
+		nombre: 'Diego F.',
+		texto: 'Gracias a Wanda pude rehabilitarme de una hernia cervical que no me permitía vivir con normalidad. Una persona destacable en su trato humano y su calidez. Profesionalmente de diez!',
 		rating: 5,
 		fecha: 'Nov 2024',
 		fuente: 'Google',
-		avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1753711317/photo-1544005313-94ddf0286df2_qicg9u.webp',
+		avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1770817655/unnamed_62_hnylmq.webp',
 	},
 	{
-		nombre: 'Carlos R.',
-		texto: 'Llegué con una lesión deportiva y gracias al tratamiento de Wanda pude volver a jugar fútbol sin dolor. Muy recomendable.',
+		nombre: 'Carla',
+		texto: 'Excelente atención',
 		rating: 5,
-		fecha: 'Oct 2024',
+		fecha: 'Oct 2023',
 		fuente: 'Google',
-		avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1753711316/photo-1500648767791-00dcc994a43e_alwlur.webp',
+		avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1770817655/unnamed_57_owg8so.webp',
 	},
 	{
-		nombre: 'Elena M.',
-		texto: 'El drenaje linfático que me realizó fue excelente. Noté mejoras desde la primera sesión. Una gran profesional.',
+		nombre: 'Elena',
+		texto: 'Excelente profesional!',
 		rating: 5,
-		fecha: 'Sep 2024',
+		fecha: 'Sep 2022',
 		fuente: 'Doctoralia',
-		avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1755631766/photo-1502685104226-ee32379fefbe_dc6oxf.webp',
+		avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1770817655/unnamed_58_wivsoa.webp',
 	},
 	{
-		nombre: 'Roberto J.',
-		texto: 'Después de mi ACV, el tratamiento neurológico de Wanda fue fundamental para mi recuperación. Excelente atención.',
+		nombre: 'Eva Maiq',
+		texto: '100% recomendable. Te vas mejor en mejor estado del que llegaste. Wanda me acompaño en todo el proceso de recuperacion de una lesion, siempre muy comprometida con mi estado de salud y de mejoria.',
 		rating: 5,
 		fecha: 'Ago 2024',
 		fuente: 'Google',
-		avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1753711316/photo-1500648767791-00dcc994a43e_alwlur.webp',
+		avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1770817654/unnamed_59_tzezwc.webp',
 	},
 	{
-		nombre: 'Lucía P.',
-		texto: 'Mi problema respiratorio mejoró mucho con las sesiones. Wanda es muy dedicada y explica todo el proceso claramente.',
+		nombre: 'Lucía Benitez',
+		texto: 'Excelente el profesionalismo. Siempre atenta y con la mejor predisposición para atacar todas mis dolencias.',
 		rating: 5,
-		fecha: 'Jul 2024',
+		fecha: 'Jul 2023',
 		fuente: 'Doctoralia',
-		avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1753711317/photo-1544005313-94ddf0286df2_qicg9u.webp',
+		avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1770817654/unnamed_60_rbtwdp.webp',
 	},
 	{
-		nombre: 'Diego F.',
-		texto: 'Excelente profesional. Me trató una contractura cervical y el alivio fue inmediato. Muy recomendable en Bahía Blanca.',
+		nombre: 'Sabrina Denk',
+		texto: 'La súper recomiendo.',
 		rating: 5,
-		fecha: 'Jun 2024',
+		fecha: 'Jun 2022',
 		fuente: 'Google',
-		avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1755631766/photo-1502685104226-ee32379fefbe_dc6oxf.webp',
+		avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1770817654/unnamed_61_nom8sq.webp',
 	},
 ]
 
@@ -91,9 +91,6 @@ export default function Testimonios() {
           ))}
         </div>
 
-        <div className="mt-8 text-center">
-          <a href="#contacto" className="inline-block text-emerald-600 font-medium hover:underline">Ver más testimonios</a>
-        </div>
       </div>
     </section>
   )
