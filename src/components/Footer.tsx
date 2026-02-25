@@ -42,6 +42,9 @@ export default function Footer() {
           <p>© {new Date().getFullYear()} Lic. Wanda Perrin - Kinesióloga. Todos los derechos reservados.</p>
           <div className="flex items-center gap-4" />
         </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-6 text-center text-sm text-slate-500">
+          Creado por <a href="https://glomun.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-emerald-600">glomun.com</a>
+        </div>
       </div>
     </footer>
   )
